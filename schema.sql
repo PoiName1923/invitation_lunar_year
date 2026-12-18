@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS attendees (
+  id INTEGER PRIMARY KEY,
+  name TEXT NOT NULL,
+  name_key TEXT NOT NULL UNIQUE
+);

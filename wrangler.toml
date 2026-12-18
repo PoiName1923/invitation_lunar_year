@@ -1,0 +1,8 @@
+name = "club-cay-me-2027"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-18"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "attendees"
+database_id = "dc23f128-8998-494e-b210-16e1adeadc15"
